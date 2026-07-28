@@ -1,0 +1,11 @@
+{
+  "name": "architect-portfolio",
+  "version": "1.0.0",
+  "description": "Premium & Minimalist Architect Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
